@@ -5292,6 +5292,101 @@
         "first_seen": "2026-11-28"
       },
       "status": "active"
+    },
+    {
+      "id": "evt-disc-20261129-001",
+      "dedupe_key": "ridhi|2026-12-07|ucsc-scholar-immersion-program-sip-2027-info-session-zoom",
+      "kid": "ridhi",
+      "title": "UCSC Scholar Immersion Program (SIP) 2027 info session (Zoom) (UC Santa Cruz SIP",
+      "date": "2026-12-07",
+      "end_date": null,
+      "time": null,
+      "type": "community",
+      "action": null,
+      "source": {
+        "kind": "discovery",
+        "ref": "https://sip.ucsc.edu",
+        "first_seen": "2026-11-29",
+        "unverified": true,
+        "why": "Learn how the summer 2027 research mentorship application works before the January window. The Zoom link is sent after filling out the interest form on the page."
+      },
+      "status": "active"
+    },
+    {
+      "id": "evt-disc-20261129-002",
+      "dedupe_key": "ridhi|2026-12-19|science-cal-renowned-scientist-lecture-free-general-audience",
+      "kid": "ridhi",
+      "title": "Science@Cal Renowned Scientist Lecture (free, general audience) (Science@Cal, UC Berkeley",
+      "date": "2026-12-19",
+      "end_date": null,
+      "time": null,
+      "type": "community",
+      "action": null,
+      "source": {
+        "kind": "discovery",
+        "ref": "https://sf.funcheap.com/sciencecal-renowned-scientist-lecture-uc-berkeley-113/",
+        "first_seen": "2026-11-29",
+        "unverified": true,
+        "why": "Free Saturday talk by a UC Berkeley scientist, first come first served. The topic isn't posted, and the date comes from a third-party listing because the official feed was down."
+      },
+      "status": "active"
+    },
+    {
+      "id": "evt-disc-20261129-003",
+      "dedupe_key": "dhruv|2026-12-19|nof-ruby-invitational-online-speech-debate-tournament-middle",
+      "kid": "dhruv",
+      "title": "NOF Ruby Invitational: online speech & debate tournament (middle school division) (National Online Forensics",
+      "date": "2026-12-19",
+      "end_date": null,
+      "time": null,
+      "type": "community",
+      "action": null,
+      "source": {
+        "kind": "discovery",
+        "ref": "https://forensicstournament.net/ruby/26",
+        "first_seen": "2026-11-29",
+        "unverified": true,
+        "why": "Low-travel tournament with a middle school division. Entries close 2026-12-15 and usually go through a school or coach account with per-event fees."
+      },
+      "status": "active"
+    },
+    {
+      "id": "evt-disc-20261129-004",
+      "dedupe_key": "both|2026-12-30|epoch-bay-area-free-12-hour-hack-club-hackathon",
+      "kid": "both",
+      "title": "Epoch Bay Area: free 12-hour Hack Club hackathon (Hack Club",
+      "date": "2026-12-30",
+      "end_date": null,
+      "time": null,
+      "type": "community",
+      "action": null,
+      "source": {
+        "kind": "discovery",
+        "ref": "https://epochba.hackclub.com/",
+        "first_seen": "2026-11-29",
+        "unverified": true,
+        "why": "Open to all middle and high school students with no coding experience needed, and meals are free. The page gives 'December 30th' without a year, so confirm it is the 2026 edition before registering."
+      },
+      "status": "active"
+    },
+    {
+      "id": "evt-disc-20261129-005",
+      "dedupe_key": "dhruv|2027-01-02|nof-palm-async-invitational-online-asynchronous-speech-tourn",
+      "kid": "dhruv",
+      "title": "NOF Palm Async Invitational: online asynchronous speech tournament (middle school division) (National Online Forensics",
+      "date": "2027-01-02",
+      "end_date": null,
+      "time": null,
+      "type": "community",
+      "action": null,
+      "source": {
+        "kind": "discovery",
+        "ref": "https://forensicstournament.net/palm/27",
+        "first_seen": "2026-11-29",
+        "unverified": true,
+        "why": "A recorded, asynchronous format is a gentle first tournament for an 11-year-old. Registration opens 2026-12-03 and closes 2027-01-02."
+      },
+      "status": "active"
     }
   ]
 }
