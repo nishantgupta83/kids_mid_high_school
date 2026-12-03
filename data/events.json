@@ -4295,7 +4295,7 @@
         "ref": "email:b548f8a72d13",
         "first_seen": "2026-10-28"
       },
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "evt-20261029-001",
@@ -4942,7 +4942,7 @@
         "ref": "email:bb1f0ce0c5e2",
         "first_seen": "2026-11-14"
       },
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "evt-20261114-003",
@@ -5065,7 +5065,7 @@
         "ref": "email:e8b4e8854b98",
         "first_seen": "2026-11-18"
       },
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "evt-20261119-001",
@@ -5390,10 +5390,10 @@
     },
     {
       "id": "evt-20261130-001",
-      "dedupe_key": "family|2026-12-02|pine-valley-school-site-council-meeting-library",
+      "dedupe_key": "family|2026-12-09|pine-valley-school-site-council-meeting-library",
       "kid": "family",
       "title": "Pine Valley School Site Council meeting (Library)",
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "end_date": null,
       "time": "14:45",
       "type": "school",
@@ -5420,7 +5420,7 @@
         "ref": "email:c6f6259c7af6",
         "first_seen": "2026-11-30"
       },
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "evt-20261130-003",
@@ -5470,6 +5470,48 @@
         "kind": "email",
         "ref": "email:c6f6259c7af6",
         "first_seen": "2026-11-30"
+      },
+      "status": "active"
+    },
+    {
+      "id": "evt-20261203-001",
+      "dedupe_key": "dhruv|2026-12-09|math-olympiad-test-2-moems-online-during-regular-class-time",
+      "kid": "dhruv",
+      "title": "Math Olympiad Test #2 (MOEMS), online during regular class time",
+      "date": "2026-12-09",
+      "end_date": null,
+      "time": null,
+      "type": "test",
+      "action": {
+        "required": true,
+        "what": "Make sure Dhruv is on time, alone in the room with working video, pencil and paper only, no calculator, all extra tabs closed, signed into his school account before Google Classroom, laptop charged. If he will be absent, tell the teacher (no makeups; an absence scores 0).",
+        "due": "2026-12-09"
+      },
+      "source": {
+        "kind": "email",
+        "ref": "email:9412f432b61b",
+        "first_seen": "2026-12-03"
+      },
+      "status": "active"
+    },
+    {
+      "id": "evt-20261203-002",
+      "dedupe_key": "ridhi|2026-12-03|cal-high-coffee-with-the-counselors-managing-academic-stress",
+      "kid": "ridhi",
+      "title": "Cal High Coffee with the Counselors: Managing Academic Stress (parents, online)",
+      "date": "2026-12-03",
+      "end_date": null,
+      "time": "09:00",
+      "type": "school",
+      "action": {
+        "required": true,
+        "what": "Register through the Teams event link in the counseling post (parents/caregivers, grades 9-12)",
+        "due": "2026-12-03"
+      },
+      "source": {
+        "kind": "email",
+        "ref": "email:4478db57f1ad",
+        "first_seen": "2026-12-03"
       },
       "status": "active"
     }
