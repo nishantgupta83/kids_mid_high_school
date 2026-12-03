@@ -28,6 +28,7 @@ GRID_MAX = 10          # DATED rows shown; the rest collapse into one tail line
 ROLLING_MAX = 3        # rolling rows always get their own slots (they sort last,
                        # so a shared cap would hide them permanently)
 STALE_DAYS = 120       # snapshot older than this gets a re-sync nudge
+CLOSED_STATUSES = {"done", "closed"}   # optional per-row "status"; absent = still open
 
 
 def _text(value):
@@ -65,6 +66,10 @@ def load_upcoming(today, path=APPS_FILE):
         title = a.get("title")
         if not isinstance(title, str) or not title:
             continue  # title is a sort tiebreak; a missing one must not blow up sorted()
+        # A row the family has finished with (submitted, not selected, ruled out) stays in
+        # the file as a record but leaves the grid. Unknown values are ignored, not hidden.
+        if _text(a.get("status")) in CLOSED_STATUSES:
+            continue
         deadline = _as_date(a.get("deadline"))
         until = _as_date(a.get("until"))
         # Rolling (no until) never expires. Otherwise hide the day after `until`.

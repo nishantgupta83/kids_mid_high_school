@@ -182,6 +182,22 @@ os.unlink(path)
 check("a passed exact deadline is dropped even with a later 'until'", rows == [],
       str([sd._when_parts(r) for r in rows]))
 
+# (b2) a row marked done/closed leaves the grid; an unknown status does not hide it
+path = write_tmp({"source": {"synced": TODAY.isoformat()}, "applications": [
+    {"id": "sent", "title": "Interest form", "deadline": "2026-11-30", "approx": True,
+     "until": "2026-12-31", "window": "now", "action": "Submit", "status": "done"},
+    {"id": "out", "title": "Ruled out", "deadline": None, "until": None,
+     "window": "Rolling", "action": "x", "status": "closed"},
+    {"id": "typo", "title": "Typo status", "deadline": None, "until": None,
+     "window": "Rolling", "action": "x", "status": "dnoe"},
+    {"id": "nonstr", "title": "Odd status", "deadline": None, "until": None,
+     "window": "Rolling", "action": "x", "status": 1}]})
+rows, _, _ = summerapps.load_upcoming(TODAY, path)
+os.unlink(path)
+ids = sorted(r["id"] for r in rows)
+check("done and closed rows are hidden; unknown/non-string status stays visible",
+      ids == ["nonstr", "typo"], str(ids))
+
 # (c) rolling rows must not be squeezed out by the dated cap
 apps = [{"id": f"d{i}", "title": f"Dated {i:02d}", "deadline": f"2027-01-{i:02d}",
          "approx": False, "until": f"2027-01-{i:02d}", "window": "x", "action": "go"}

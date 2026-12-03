@@ -32,8 +32,9 @@
       "verify": true,
       "window": "Interest form - now (Oct-Nov)",
       "action": "Submit the 2027 interest form",
-      "note": "Grades 9-12, 15+; camp dates still TBA",
-      "until": "2026-12-15"
+      "note": "Interest form submitted (Dec 2026). Camp dates still TBA - apply when they post",
+      "until": "2026-12-15",
+      "status": "done"
     },
     {
       "id": "cmea-all-state",
@@ -45,8 +46,9 @@
       "verify": true,
       "window": "Fall-winter - via band director",
       "action": "Ask the band director to submit her audition",
-      "note": "Director usually submits; approx $25-50",
-      "until": "2027-01-31"
+      "note": "Auditioned for 2026-27; not selected. Can audition again in grade 11",
+      "until": "2027-01-31",
+      "status": "closed"
     },
     {
       "id": "stanford-stars-ask",
@@ -57,9 +59,10 @@
       "approx": true,
       "verify": true,
       "window": "Ask before the winter cycle",
-      "action": "Email the program to ask whether she qualifies on her current visa",
-      "note": "Listed as 'US citizens or residents'; unresolved - worth one email",
-      "until": "2026-12-31"
+      "action": "No email needed - ruled out on age",
+      "note": "Program rule: 16 by June 14, 2027, no exceptions - not eligible for 2027. Revisit for 2028",
+      "until": "2026-12-31",
+      "status": "closed"
     },
     {
       "id": "cccsef-preapproval",

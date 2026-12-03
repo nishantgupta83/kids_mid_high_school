@@ -65,6 +65,23 @@
         7,
         1
       ],
+      "state": "missed",
+      "last_note": "Not eligible for 2027: the 2027 program starts June 14, 2027 and needs 16 by start date; the 2027 page also lists counties without Contra Costa (2026 page included it). Moved to the 2028 watch"
+    },
+    {
+      "id": "watch-stanford-grips-2028",
+      "source_id": "stanford-grips",
+      "kid": "ridhi",
+      "title": "Stanford GRIPS genomics internship — 2028 application window",
+      "expected_open": "2028-01-05",
+      "check_from": "2027-12-01",
+      "hard_deadline": "2028-02-28",
+      "why": "Genomics internship, free ($55 fee). She clears the 16-by-start rule for 2028. CHECK FIRST: the 2027 page dropped Contra Costa from the eligible counties - email the program to confirm",
+      "alert_days_before": [
+        14,
+        7,
+        1
+      ],
       "state": "waiting"
     },
     {
