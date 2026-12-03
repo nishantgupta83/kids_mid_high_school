@@ -97,10 +97,10 @@
       "track": "research",
       "deadline": "2026-12-15",
       "approx": true,
-      "verify": true,
-      "window": "Registration ~Dec",
-      "action": "Register as soon as it opens",
-      "note": "Good fit for early June, before the Cleveland trip",
+      "verify": false,
+      "window": "Public registration opens Dec 16, 2026",
+      "action": "Register for Biotech Engineering & Genetics (grades 10-12); sessions start Jun 21 or later",
+      "note": "UC Berkeley campus; sessions Jun 21-25, Jun 28-Jul 2, Jul 12-16, Jul 26-30",
       "until": "2027-01-15"
     },
     {
@@ -141,6 +141,19 @@
       "action": "Check whether the program is open to non-local students",
       "note": "Likely restricted to local students - verify before counting on it",
       "until": "2027-03-31"
+    },
+    {
+      "id": "stanford-trivalley-clinical",
+      "title": "Stanford Health Care Tri-Valley Clinical Academy",
+      "org": "Stanford Health Care Tri-Valley",
+      "track": "clinical",
+      "deadline": "2027-02-01",
+      "approx": false,
+      "verify": false,
+      "window": "Apply by Feb 1, 2027 (program Jul 19-30, Pleasanton)",
+      "action": "Apply on SlideRoom: transcript + resume",
+      "note": "Rising juniors OK; 16 at start; ~$5,000 program fee + $50 application fee",
+      "until": "2027-02-01"
     },
     {
       "id": "nfa-hs-soloist",
