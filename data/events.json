@@ -5437,7 +5437,7 @@
         "ref": "email:c6f6259c7af6",
         "first_seen": "2026-11-30"
       },
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "evt-20261130-004",
@@ -5513,7 +5513,7 @@
         "ref": "email:4478db57f1ad",
         "first_seen": "2026-12-03"
       },
-      "status": "active"
+      "status": "expired"
     }
   ]
 }
