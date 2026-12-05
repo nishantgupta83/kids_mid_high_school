@@ -5514,6 +5514,78 @@
         "first_seen": "2026-12-03"
       },
       "status": "expired"
+    },
+    {
+      "id": "evt-20261205-001",
+      "dedupe_key": "ridhi|2026-12-09|cal-high-winter-band-concert-wind-ensemble-5-30-pm-call-time",
+      "kid": "ridhi",
+      "title": "Cal High Winter Band Concert (Wind Ensemble), 5:30 PM call time in band room",
+      "date": "2026-12-09",
+      "end_date": null,
+      "time": "17:30",
+      "type": "school",
+      "action": null,
+      "source": {
+        "kind": "email",
+        "ref": "email:6205ac74e257",
+        "first_seen": "2026-12-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "evt-20261205-002",
+      "dedupe_key": "ridhi|2026-12-12|cocoa-cram-finals-study-session-chs-library",
+      "kid": "ridhi",
+      "title": "Cocoa & Cram finals study session (CHS library)",
+      "date": "2026-12-12",
+      "end_date": null,
+      "time": "09:00",
+      "type": "school",
+      "action": {
+        "required": true,
+        "what": "Sign up on the form for the whole session or one time slot. Space is limited to 75 students at a time.",
+        "due": "2026-12-11"
+      },
+      "source": {
+        "kind": "email",
+        "ref": "email:2d573ee1024c",
+        "first_seen": "2026-12-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "evt-20261205-003",
+      "dedupe_key": "dhruv|2026-12-09|math-olympiad-challenge-problem-ms-pv3-and-sat-pv3-due",
+      "kid": "dhruv",
+      "title": "Math Olympiad: Challenge Problem (MS PV3) and SAT PV3 due",
+      "date": "2026-12-09",
+      "end_date": null,
+      "time": null,
+      "type": "homework",
+      "action": null,
+      "source": {
+        "kind": "email",
+        "ref": "email:f9a3ad98bb9e",
+        "first_seen": "2026-12-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "evt-20261205-004",
+      "dedupe_key": "dhruv|2026-12-15|language-arts-6-argumentative-drafting-notebook-due",
+      "kid": "dhruv",
+      "title": "Language Arts 6: Argumentative Drafting Notebook due",
+      "date": "2026-12-15",
+      "end_date": null,
+      "time": null,
+      "type": "homework",
+      "action": null,
+      "source": {
+        "kind": "email",
+        "ref": "email:f9a3ad98bb9e",
+        "first_seen": "2026-12-05"
+      },
+      "status": "active"
     }
   ]
 }
