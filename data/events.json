@@ -4568,7 +4568,7 @@
         "unverified": true,
         "why": "$8 per student, grade 12 and below, register by Nov 27. Students who compete in another BMT 2026 event are excluded. It has no lower age limit but is run for older students, so it would be a stretch for Dhruv."
       },
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "evt-disc-20261101-010",
@@ -4587,7 +4587,7 @@
         "unverified": true,
         "why": "Free one-day local hackathon for high school and early-college students, 8 AM-8:30 PM; applications open."
       },
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "evt-disc-20261101-011",
@@ -5177,7 +5177,7 @@
         "unverified": true,
         "why": "Free, beginner-friendly local hackathon with a first-timer prize track. Applications are open."
       },
-      "status": "active"
+      "status": "expired"
     },
     {
       "id": "evt-disc-20261122-002",
@@ -5584,6 +5584,63 @@
         "kind": "email",
         "ref": "email:f9a3ad98bb9e",
         "first_seen": "2026-12-05"
+      },
+      "status": "active"
+    },
+    {
+      "id": "evt-disc-20261206-001",
+      "dedupe_key": "both|2026-12-16|lawrence-hall-of-science-teen-research-programs-summer-2027",
+      "kid": "both",
+      "title": "Lawrence Hall of Science Teen Research Programs: summer 2027 registration opens to the public (The Lawrence Hall of Science (UC Berkeley",
+      "date": "2026-12-16",
+      "end_date": null,
+      "time": null,
+      "type": "community",
+      "action": null,
+      "source": {
+        "kind": "discovery",
+        "ref": "https://www.lawrencehallofscience.org/visitors/teen-research-programs/",
+        "first_seen": "2026-12-06",
+        "unverified": true,
+        "why": "Ridhi (entering grade 11) fits 'Biotech Engineering and Innovations in Genetics' (entering grades 10-12). Dhruv (entering grade 7) fits 'Body Systems and Biomedical Innovations' or 'Coding and Engineering Nano-Satellites' (entering grades 7-9). Popular sessions fill early. Financial aid deadline 202"
+      },
+      "status": "active"
+    },
+    {
+      "id": "evt-disc-20261206-002",
+      "dedupe_key": "dhruv|2027-01-16|nof-onyx-invitational-online-speech-debate-tournament-with-m",
+      "kid": "dhruv",
+      "title": "NOF Onyx Invitational: online speech & debate tournament with middle school events (National Online Forensics",
+      "date": "2027-01-16",
+      "end_date": null,
+      "time": null,
+      "type": "community",
+      "action": null,
+      "source": {
+        "kind": "discovery",
+        "ref": "https://forensicstournament.net/onyx/27",
+        "first_seen": "2026-12-06",
+        "unverified": true,
+        "why": "A one-day online tournament, a low-commitment first try at competition. Middle school events include Impromptu, Informative, Extemp, Public Forum, LD and Congress. Registration opens 2026-12-17 and closes 2027-01-12 at 8 pm PT; up to 3 events per student. There is no separate novice division."
+      },
+      "status": "active"
+    },
+    {
+      "id": "evt-disc-20261206-003",
+      "dedupe_key": "ridhi|2027-02-27|tri-valley-teen-job-career-fair",
+      "kid": "ridhi",
+      "title": "Tri-Valley Teen Job & Career Fair (City of Dublin with San Ramon, Pleasanton, Danville and the Dublin/San Ramon Women's Club",
+      "date": "2027-02-27",
+      "end_date": null,
+      "time": null,
+      "type": "community",
+      "action": null,
+      "source": {
+        "kind": "discovery",
+        "ref": "https://dublin.ca.gov/2546/Teen-Job-Career-Fair",
+        "first_seen": "2026-12-06",
+        "unverified": true,
+        "why": "Free fair a few minutes from home, for ages 15-19. It falls just past the 6-week window but is worth putting on the calendar now."
       },
       "status": "active"
     }

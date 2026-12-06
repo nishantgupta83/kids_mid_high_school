@@ -1193,6 +1193,48 @@
       "found": "2026-11-29-b5350955",
       "confidence": "estimated",
       "state": "pending"
+    },
+    {
+      "id": "prop-stanford-explore-lecture-series",
+      "name": "Stanford EXPLORE: lecture series on biomedical research for high school students",
+      "kid": "ridhi",
+      "category": "program",
+      "url": "https://med.stanford.edu/explore.html",
+      "scan_method": "http_diff",
+      "why": "Stanford Medicine lecture series on biomedical research and careers in medicine. Low cost of entry, no homework, and it can be taken by Zoom.",
+      "eligibility_note": "Grades 9-12 at registration; must be a US citizen or permanent resident; a year of high school biology recommended. Summer 2027: Session 1 July 6-10 (Zoom), Session 2 July 12-30. Registration opens 2027-03-01.",
+      "replaces_source_id": null,
+      "found": "2026-12-06-427b5fac",
+      "confidence": "verified",
+      "state": "pending"
+    },
+    {
+      "id": "prop-trivalley-teen-job-career-fair",
+      "name": "Tri-Valley Teen Job & Career Fair (City of Dublin with San Ramon, Pleasanton and Danville)",
+      "kid": "ridhi",
+      "category": "event",
+      "url": "https://dublin.ca.gov/2546/Teen-Job-Career-Fair",
+      "scan_method": "http_diff",
+      "why": "Free annual fair in San Ramon for local teens, run by four Tri-Valley cities, with jobs and career exposure.",
+      "eligibility_note": "Ages 15-19, so Ridhi qualifies now. Bring a high school ID or other proof of age and school.",
+      "replaces_source_id": null,
+      "found": "2026-12-06-d9302d6b",
+      "confidence": "verified",
+      "state": "pending"
+    },
+    {
+      "id": "prop-scioly-at-berkeley",
+      "name": "Science Olympiad @ Berkeley Invitational (Division B)",
+      "kid": "dhruv",
+      "category": "event",
+      "url": "https://scilympiad.com/scioly-at-berkeley",
+      "scan_method": "http_diff",
+      "why": "A UC Berkeley STEM team competition for Northern California schools, at middle-school level (Division B).",
+      "eligibility_note": "Only school teams can enter, not individuals (36-team cap, $250 per team). 2027 entries are closed (the waitlist round was 2026-11-16). Worth watching for 2028 if Pine Valley fields a team.",
+      "replaces_source_id": null,
+      "found": "2026-12-06-946e91b0",
+      "confidence": "verified",
+      "state": "pending"
     }
   ]
 }
