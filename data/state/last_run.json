@@ -1,12 +1,12 @@
 {
-  "run_id": "run-20261207-070108-9e851a",
-  "date": "2026-12-07",
-  "at": "2026-12-07T07:01:08",
-  "mode": "full",
+  "run_id": "run-20261208-070017-4b31b0",
+  "date": "2026-12-08",
+  "at": "2026-12-08T07:00:17",
+  "mode": "quiet",
   "ok": true,
-  "duration_s": 66,
+  "duration_s": 17,
   "steps": {
     "email": "1",
-    "mode": "full"
+    "mode": "quiet"
   }
 }
