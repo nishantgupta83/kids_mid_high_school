@@ -18,8 +18,8 @@
         },
         "region_hint": "opportunity results list",
         "frequency": "daily",
-        "next_check_date": "2026-12-11",
-        "last_checked": "2026-12-10",
+        "next_check_date": "2026-12-12",
+        "last_checked": "2026-12-11",
         "last_hash": "cb74a8c914fdc9395a1a7a44ac2698dffb4bf57f1cea539f71a5368a7e190c20",
         "etag": null,
         "last_modified": null,
@@ -59,12 +59,12 @@
         "params": {},
         "region_hint": "posted opportunities list",
         "frequency": "daily",
-        "next_check_date": "2026-12-11",
-        "last_checked": "2026-12-10",
+        "next_check_date": "2026-12-12",
+        "last_checked": "2026-12-11",
         "last_hash": "0eb888a3aa4a36e832a7c94c4d3e96421989ef310d055f6ee23d65c1fc3ae70f",
         "etag": "\"414d6722884dd1:0\"",
         "last_modified": "Fri, 04 Dec 2026 19:48:35 GMT",
-        "consecutive_failures": 1
+        "consecutive_failures": 0
       },
       "eligibility": {
         "age_min": null,
@@ -513,11 +513,11 @@
         "params": {},
         "region_hint": "eligibility + application dates",
         "frequency": "window_only",
-        "next_check_date": "2026-12-11",
-        "last_checked": "2026-12-10",
+        "next_check_date": "2026-12-12",
+        "last_checked": "2026-12-11",
         "last_hash": "76e19cae88b2c752e5bbc99b2041a3c96d62a25b8a373444595a0f5f9167607a",
         "etag": null,
-        "last_modified": "Thu, 10 Dec 2026 02:35:00 GMT",
+        "last_modified": "Thu, 10 Dec 2026 09:53:39 GMT",
         "consecutive_failures": 0
       },
       "eligibility": {
@@ -802,12 +802,12 @@
         "params": {},
         "region_hint": "Fall School Site Specific Information, key dates, schedule pickup / orientation announcements",
         "frequency": "daily",
-        "next_check_date": "2026-12-11",
-        "last_checked": "2026-12-10",
+        "next_check_date": "2026-12-12",
+        "last_checked": "2026-12-11",
         "last_hash": "0c98860dfac460e19a0a14189fcec534aa24fedf52f76811536c776f66f52d45",
         "etag": "\"937a3c8e2c84dd1:0\"",
         "last_modified": "Fri, 04 Dec 2026 20:17:59 GMT",
-        "consecutive_failures": 1
+        "consecutive_failures": 0
       },
       "eligibility": {
         "age_min": null,
