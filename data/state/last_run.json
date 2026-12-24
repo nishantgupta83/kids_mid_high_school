@@ -1,10 +1,10 @@
 {
-  "run_id": "run-20261224-070037-c1e156",
+  "run_id": "run-20261224-120028-63a859",
   "date": "2026-12-24",
-  "at": "2026-12-24T07:00:37",
+  "at": "2026-12-24T12:00:28",
   "mode": "degraded-no-llm",
   "ok": false,
-  "duration_s": 35,
+  "duration_s": 28,
   "steps": {
     "email": "1",
     "mode": "degraded-no-llm"
